@@ -11,7 +11,7 @@
 
 *Empowering quality education for every deserving student through digital transformation*
 
-[Demo](#-prototype--demo) • [Features](#-key-features) • [Architecture](#-architecture) • [Installation](#-installation) • [Team](#-team)
+[Demo][#(https://youtu.be/bEie-AG-afc)] • [Features](#-key-features) • [Architecture](#-architecture) • [Installation](#-installation) • [Team](#-team)
 
 ---
 
@@ -2029,7 +2029,7 @@ We would like to express our gratitude to:
 **Documentation:**
 - 📚 [User Guide](https://docs.maatramkk360.org/user-guide)
 - 💻 [API Documentation](https://docs.maatramkk360.org/api)
-- 🎥 [Video Tutorials](https://www.youtube.com/@maatramkk360)
+- 🎥 [Video Tutorials][(https://youtu.be/bEie-AG-afc)]
 - ❓ [FAQ](https://maatramkk360.org/faq)
 
 **Community:**
@@ -2038,15 +2038,15 @@ We would like to express our gratitude to:
 - 💡 [Feature Requests](https://github.com/ActionHub-KCT/maatram-kk360/issues/new?template=feature_request.md)
 
 **Direct Support:**
-- 📧 **Email:** support@maatramkk360.org
-- 📧 **Team Email:** actionhub@kct.ac.in
-- 📱 **WhatsApp:** +91 XXXXX XXXXX (Business Hours: 9 AM - 6 PM IST)
-- 🌐 **Website:** https://maatramkk360.org
+- 📧 **Email:** akshlearn13@gmail.com
+- 📧 **Team Email:** akshayaa.23cs@kct.ac.in
+- 📱 **WhatsApp:** +91 9962517979 (Business Hours: 9 AM - 6 PM IST)
+- 🌐 **Website:** [(https://maatramfoundation.com/)]
 
 ### Report Security Issues
 
 If you discover a security vulnerability, please email us at:
-🔒 **security@maatramkk360.org**
+🔒 **akshlearn13@gmail.com**
 
 Please do NOT create public GitHub issues for security vulnerabilities.
 
