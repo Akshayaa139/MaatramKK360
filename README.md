@@ -11,7 +11,7 @@
 
 *Empowering quality education for every deserving student through digital transformation*
 
-[Demo][#(https://youtu.be/bEie-AG-afc)] • [Features](#-key-features) • [Architecture](#-architecture) • [Installation](#-installation) • [Team](#-team)
+[Demo](#https://youtu.be/bEie-AG-afc) • [Features](#-key-features) • [Architecture](#-architecture) • [Installation](#-installation) • [Team](#-team)
 
 ---
 
